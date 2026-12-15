@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: "Chakra Petch", sans-serif;
+    --font-body: "Plus Jakarta Sans", sans-serif;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-body);
+    background-color: #ffffff;
+    color: #141414;
+  }
+
+  body {
+    margin: 0;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+.font-tech {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+/* Reproduces the striped horizontal scanline lettering from the high-fidelity PDF */
+.scanline-fill {
+  -webkit-mask-image: repeating-linear-gradient(
+    to bottom,
+    #000 0px,
+    #000 2.5px,
+    rgba(0, 0, 0, 0.35) 2.5px,
+    rgba(0, 0, 0, 0.35) 3.8px
+  );
+  mask-image: repeating-linear-gradient(
+    to bottom,
+    #000 0px,
+    #000 2.5px,
+    rgba(0, 0, 0, 0.35) 2.5px,
+    rgba(0, 0, 0, 0.35) 3.8px
+  );
+}
+
+.aura-pink-gradient {
+  background:
+    radial-gradient(circle at 92% 94%, rgba(255, 255, 255, 0.96) 0%, rgba(255, 255, 255, 0) 42%),
+    radial-gradient(circle at 6% 96%, rgba(255, 255, 255, 0.9) 0%, rgba(255, 255, 255, 0) 36%),
+    linear-gradient(128deg, #d83173 0%, #e14d86 28%, #e975a2 58%, #f2acc5 82%, #fbe8ef 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

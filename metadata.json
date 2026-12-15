@@ -1,0 +1,6 @@
+{
+  "name": "Aura — Portafolio de Diseño Visual",
+  "description": "Portafolio web de Aura, diseñadora visual especializada en branding, rebranding, diseño de empaques y diseño publicitario.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
